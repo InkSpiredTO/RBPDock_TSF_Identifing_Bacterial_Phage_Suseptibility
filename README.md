@@ -1,12 +1,15 @@
 # RBPDock
 
-## Download E. coli phages from PhageDive
+## ✅ Requirements
 
-Install dependencies and run:
-
+#### Install dependencies via requirements.txt:
 ```sh
 pip install -r requirements.txt
-python main.py
+```
+
+#### Download the required csv:
+```sh
+python download_phage_csv.py
 ```
 
 The default output is `phagedive_ecoli_phages.csv`. Records are filtered to
@@ -15,9 +18,12 @@ Description, and FASTA sequence data in the `Phage sequences` column. Phages
 for which no sequence can be retrieved are omitted. `excluded_phages.txt`
 contains the excluded count and names.
 
-Useful options:
+#### Download the required csv (Alternatives):
 
 ```sh
 python main.py --output results.csv --excluded-output excluded_phages.txt
 python main.py --limit 10  # process only 10 matching rows
 ```
+
+## 🏁 Run
+
