@@ -201,7 +201,7 @@ def main():
 
     excluded_path = Path(args.excluded_output)
     with excluded_path.open("w", encoding="utf-8") as excluded_file:
-        excluded_file.write(f"Excluded phage count: {len(excluded)}\n")
+        excluded_file.write(f"This .txt file documents the e.coli phages on Phage Dive that have \nbeen excluded from the csv created by the download_phage_csv.py file.\n The excluded phages have been documented here for your reference.\n\nExcluded phage count: {len(excluded)}\n")
         for name in excluded:
             excluded_file.write(f"{name}\n")
 

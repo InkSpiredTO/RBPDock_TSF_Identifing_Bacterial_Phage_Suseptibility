@@ -1,8 +1,3 @@
-This .txt file documents the e.coli phages on Phage Dive that have 
-been excluded from the csv created by the download_phage_csv.py file 
-
-The excluded phages have been documented here for your reference.
-
 Excluded phage count: 99
 
 Escherichia phage 16
