@@ -1,0 +1,106 @@
+This .txt file documents the e.coli phages on Phage Dive that have 
+been excluded from the csv created by the download_phage_csv.py file 
+
+The excluded phages have been documented here for your reference.
+
+Excluded phage count: 99
+
+Escherichia phage 16
+Escherichia phage 2
+Escherichia phage beta 4Q
+Escherichia phage BW-1
+Escherichia phage C-1
+Escherichia phage E920g
+Escherichia phage Esc-7-11
+Escherichia phage Ffm
+Escherichia phage H-19J
+Escherichia phage Haiti
+Escherichia phage HER252
+Escherichia phage HK243
+Escherichia phage J
+Escherichia phage K20
+Escherichia phage M13mp18
+Escherichia phage MB4
+Escherichia phage O103
+Escherichia phage O9-1
+Escherichia phage Omega 8
+Escherichia phage P1 (Escherichia virus P1)
+Escherichia phage P1D
+Escherichia phage P1kc
+Escherichia phage Phi Pst-W2
+Escherichia phage Phi Pst-W5
+Escherichia phage pilH alpha
+Escherichia phage PR64FS
+Escherichia phage pt1
+Escherichia phage Qbeta (Qubevirus durum)
+
+Escherichia phage SS4
+
+Escherichia phage T1UV
+Escherichia phage T2
+
+
+
+
+
+
+
+Escherichia phage T6
+
+
+Escherichia phage TC4
+Escherichia phage U3
+Escherichia phage vB_Eco_WFN8246
+Escherichia phage vB_Eco-PT-GWK01
+Escherichia phage vB_Eco-PT-MH-01
+Escherichia phage vB_Eco-STW12
+Escherichia phage vB_EcoM_AIIA2293
+Escherichia phage vB_EcoM_Bhz7
+Escherichia phage vB_EcoM_G18
+Escherichia phage vB_EcoM_G2540-2
+Escherichia phage vB_EcoM_G2540-4
+Escherichia phage vB_EcoM_KWBSE43-2
+
+Escherichia phage vB_EcoM_WfaE185
+Escherichia phage vB_EcoM-Bhz63
+Escherichia phage vB_EcoM-fFi-Eco06
+
+Escherichia phage vB_EcoM-fFi-Eco07
+
+Escherichia phage vB_EcoM-fHo-Eco02 (Escherichia virus T4)
+Escherichia phage vB_EcoM-fJo-Eco3
+
+Escherichia phage vB_EcoM-G7
+Escherichia phage vB_EcoM-PTJN-7
+Escherichia phage vB_EcoM-PTJN-8
+Escherichia phage vB_EcoM-PTJN1
+Escherichia phage vB_EcoM-PTJN2
+Escherichia phage vB_EcoM-PTJN3
+Escherichia phage vB_EcoM-PTJN4
+Escherichia phage vB_EcoM-STW1
+Escherichia phage vB_EcoM-WFD1823
+Escherichia phage vB_EcoP_KAW1A2540
+Escherichia phage vB_EcoP_T3K12 (Bas66)
+Escherichia phage vB_EcoP-fFi-Eco01
+Escherichia phage vB_EcoP-fHe-Eco02
+Escherichia phage vB_EcoP-fOu-Eco01
+Escherichia phage vB_EcoP-fTu-Eco01
+Escherichia phage vB_EcoP-M2
+Escherichia phage vB_EcoP-PT-JD01
+Escherichia phage vB_EcoS_4596
+Escherichia phage vB_EcoS_Fiesly-1
+Escherichia phage vB_EcoS_KAW4
+Escherichia phage vB_EcoS_Leineweber
+
+Escherichia phage vB_EcoS_PTJS-SuperMara
+Escherichia phage vB_EcoS-A1E185
+Escherichia phage vB_EcoS-PT-GWK02
+
+Escherichia phage vB_EcoS-PT-JD02
+Escherichia phage vB_EcoS-PT-KM-Finnie
+Escherichia phage vB_EcoS-PT-KM-Oker
+Escherichia phage vB_EcoS-PTJS-SteZe
+Escherichia phage vB_EcoS-Spe3
+Escherichia phage vB_EcoS-Spe4
+Escherichia phage vB_EcoS-ST W9
+Escherichia phage WFM8246
