@@ -22,6 +22,8 @@ contains the excluded count and names.
 
 ```sh
 python main.py --output results.csv --excluded-output excluded_phages.txt
+```
+```sh
 python main.py --limit 10  # process only 10 matching rows
 ```
 
