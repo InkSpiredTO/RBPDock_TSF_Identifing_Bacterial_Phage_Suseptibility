@@ -25,17 +25,21 @@
 pip install -r requirements.txt
 ```
 
-#### Download the required csv:
+#### Download the required CSV files:
 ```sh
 python download_phage_csv.py
 ```
 
-The default output is `phagedive_ecoli_phages.csv`. Records are filtered to Escherichia coli hosts and include Type cycle, Type phage, Morphotype, Plaque Description, and FASTA sequence data in the `Phage sequences` column. 
-Phages for which no sequence can be retrieved are omitted. `excluded_phages.txt` contains the number of excluded phages as well as their names.
+The default run writes two CSV files for Escherichia coli records:
 
-#### Download the required csv (Alternatives):
+- `phagedive_ecoli_phages.csv` contains the other record fields: ID, Name, Type cycle, Type phage, Morphotype, and Plaque Description.
+- `phagedive_ecoli_phage_sequences.csv` contains only the `Phage sequences` column.
+
+Both files keep the same retained-record order, so row N in each file describes the same phage. Records for which no sequence can be retrieved are omitted from both files. `excluded_phages.txt` contains the number of excluded phages and their names.
+
+#### Download the required CSV files (alternatives):
 ```sh
-python download_phage_csv.py --output results.csv --excluded-output excluded_phages.txt  # do not create the excluded_phages.txt file
+python download_phage_csv.py --output results_metadata.csv --sequences-output results_sequences.csv --excluded-output excluded_phages.txt
 ```
 ```sh
 python download_phage_csv.py --limit 10  # process only 10 matching rows

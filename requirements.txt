@@ -1,2 +1,7 @@
 beautifulsoup4>=4.12,<5
 requests>=2.31,<3
+biopython>=1.83,<2
+pandas>=2.0,<3
+torch>=2.0,<3
+tqdm>=4.66,<5
+transformers>=4.40,<6

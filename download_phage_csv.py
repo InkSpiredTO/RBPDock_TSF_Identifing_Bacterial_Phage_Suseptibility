@@ -140,9 +140,10 @@ def get_strain_data(session, strain_id, delay):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Download E. coli phage records and sequences from PhageDive."
+        description="Download E. coli phage metadata and sequences from PhageDive into separate CSV files."
     )
-    parser.add_argument("--output", default="phagedive_ecoli_phages.csv")
+    parser.add_argument("--output", default="phagedive_ecoli_phages.csv", help="Metadata CSV output")
+    parser.add_argument("--sequences-output", default="phagedive_ecoli_phage_sequences.csv", help="Sequence-only CSV output")
     parser.add_argument("--excluded-output", default="excluded_phages.txt")
     parser.add_argument("--limit", type=int, help="Only process this many matching rows (for testing)")
     parser.add_argument("--delay", type=float, default=0.35, help="Delay in seconds between NCBI requests")
@@ -185,19 +186,23 @@ def main():
         })
         time.sleep(args.delay)
 
-    fieldnames = [
+    metadata_fieldnames = [
         "ID",
         "Name",
         "Type cycle",
         "Type phage",
         "Morphotype",
         "Plaque Description",
-        "Phage sequences",
     ]
     with open(args.output, "w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=fieldnames)
+        writer = csv.DictWriter(csv_file, fieldnames=metadata_fieldnames, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(output_rows)
+
+    with open(args.sequences_output, "w", newline="", encoding="utf-8") as csv_file:
+        writer = csv.DictWriter(csv_file, fieldnames=["Phage sequences"])
+        writer.writeheader()
+        writer.writerows({"Phage sequences": row["Phage sequences"]} for row in output_rows)
 
     excluded_path = Path(args.excluded_output)
     with excluded_path.open("w", encoding="utf-8") as excluded_file:
@@ -205,7 +210,8 @@ def main():
         for name in excluded:
             excluded_file.write(f"{name}\n")
 
-    print(f"Wrote {len(output_rows)} records to {args.output}")
+    print(f"Wrote {len(output_rows)} metadata records to {args.output}")
+    print(f"Wrote {len(output_rows)} sequences to {args.sequences_output}")
     print(f"Excluded {len(excluded)} phages; names written to {excluded_path}")
 
 
