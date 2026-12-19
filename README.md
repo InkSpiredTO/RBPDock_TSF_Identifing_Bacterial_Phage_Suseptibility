@@ -16,10 +16,10 @@ Phages for which no sequence can be retrieved are omitted. `excluded_phages.txt`
 
 #### Download the required csv (Alternatives):
 ```sh
-python main.py --output results.csv --excluded-output excluded_phages.txt
+python download_phage_csv.py --output results.csv --excluded-output excluded_phages.txt  # do not create the excluded_phages.txt file
 ```
 ```sh
-python main.py --limit 10  # process only 10 matching rows
+python download_phage_csv.py --limit 10  # process only 10 matching rows
 ```
 
 ## 🏁 Run
