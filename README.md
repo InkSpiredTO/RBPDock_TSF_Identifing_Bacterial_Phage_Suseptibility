@@ -11,7 +11,7 @@
 </p>
 
 This database will be provided with the code used to generate it.
-Running the code to generate your own copy of database is not recommended, due to it's lengthy runtime. However if it is desired to do so, instructions can be found below.
+Running the code to generate your own copy of database is not recommended due to it's lengthy runtime. However if it is desired to do so, instructions can be found below.
 
 <a id="how-it-works"></a>
 ## ⚙️ How it works
