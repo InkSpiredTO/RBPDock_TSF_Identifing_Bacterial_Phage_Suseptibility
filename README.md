@@ -24,6 +24,8 @@ Running the code to generate your own copy of database is not recommended due to
 <a id="requirements"></a>
 ## ✅ Requirements
 
+> ⚠️ Install the requirements **only** if you want to generate your own copy of the dataset
+
 #### Install dependencies via requirements.txt:
 ```sh
 pip install -r requirements.txt
@@ -53,6 +55,7 @@ python download_phage_csv.py --limit 10  # process only 10 matching rows
 <a id="run"></a>
 ## 🏁 Run
 
+> ⚠️ Run the following code **only** if you want to generate your own copy of the dataset
 
 
 <a id="project-layout"></a>
