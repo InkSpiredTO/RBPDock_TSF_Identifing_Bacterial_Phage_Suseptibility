@@ -10,6 +10,9 @@
   <a href="#notes-and-limitations"><img alt="📝 Notes and limitations" src="https://img.shields.io/badge/NOTES%20AND%20LIMITATIONS-F2A7C6?style=for-the-badge&labelColor=14213D"></a>
 </p>
 
+This database will be provided with the code used to generate it.
+Running the code to generate your own copy of database is not recommended, due to it's lengthy runtime. However if it is desired to do so, instructions can be found below.
+
 <a id="how-it-works"></a>
 ## ⚙️ How it works
 
@@ -20,6 +23,7 @@
 
 <a id="requirements"></a>
 ## ✅ Requirements
+
 #### Install dependencies via requirements.txt:
 ```sh
 pip install -r requirements.txt
@@ -48,6 +52,7 @@ python download_phage_csv.py --limit 10  # process only 10 matching rows
 
 <a id="run"></a>
 ## 🏁 Run
+
 
 
 <a id="project-layout"></a>
