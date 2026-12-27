@@ -8,3 +8,6 @@ pharokka_smoke
 output_pharokka
 phagedive_ecoli_fastas
 output_pharokka_uncleaned
+phagedive_ecoli_fasta_manifest.json
+.DS_Store
+output_pharokka.zip
