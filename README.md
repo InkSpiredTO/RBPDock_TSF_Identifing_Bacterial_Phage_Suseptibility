@@ -33,7 +33,7 @@ pip install -r requirements.txt
 
 ### 2. Download the required CSV files:
 ```sh
-python download_phage_csv.py
+python 1_download_phage_csv.py
 ```
 
 The default run writes two CSV files for Escherichia coli records:
@@ -45,10 +45,10 @@ Both files keep the same retained-record order, so row N in each file describes 
 
 #### Download the required CSV files (alternatives):
 ```sh
-python download_phage_csv.py --output results_metadata.csv --sequences-output results_sequences.csv --excluded-output excluded_phages.txt
+python 1_download_phage_csv.py --output results_metadata.csv --sequences-output results_sequences.csv --excluded-output excluded_phages.txt
 ```
 ```sh
-python download_phage_csv.py --limit 10  # process only 10 matching rows
+python 1_download_phage_csv.py --limit 10  # process only 10 matching rows
 ```
 
 ### 3. Use Pharokka-only bacteriophage annotation notebook
@@ -65,7 +65,7 @@ The Pharokka-only notebook is designed to run in a Conda-enabled local Jupyter e
    ```sh
    jupyter lab
    ```
-   Open `Pharokka-only bacteriophage annotation.ipynb` and select a Python Jupyter kernel (the Conda environments used by the notebook are managed by the notebook cells, rather than by `requirements.txt`).
+   Open `2_Pharokka-only bacteriophage annotation.ipynb` and select a Python Jupyter kernel (the Conda environments used by the notebook are managed by the notebook cells, rather than by `requirements.txt`).
 3. Run the cells from top to bottom: create/verify `pharokka_env`, verify Pharokka, download `pharokka_db`, prepare FASTA files, and run Pharokka. The database download and full annotation runs can require substantial time and disk space.
 
 For a single uploaded/selected FASTA, set `INPUT_FILE` in the final Pharokka run cell. Otherwise, the notebook uses `SEQUENCE_CSV` and the prepared FASTA manifest. Outputs are written under `output_pharokka` (or the configured output directory) and zipped beside it.
@@ -79,6 +79,11 @@ For a single uploaded/selected FASTA, set `INPUT_FILE` in the final Pharokka run
 
 <a id="project-layout"></a>
 ## 📋 Project layout
+
+- `1_download_phage_csv.py` downloads and prepares the phage metadata and sequence CSV files.
+- `2_Pharokka-only bacteriophage annotation.ipynb` prepares FASTA inputs and runs Pharokka.
+- `3_pharokka_output_filter.py` filters Pharokka output for downstream use.
+- `PhageRBPdetect_v4_inference.py` runs RBP detection inference.
 
 
 <a id="notes-and-limitations"></a>
