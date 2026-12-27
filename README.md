@@ -1,5 +1,4 @@
 # RBPDock
-<p align="center"> 🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸</p>
 
 <p align="center">
   <a href="#how-it-works"><img alt="⚙️ How it works" src="https://img.shields.io/badge/HOW%20IT%20WORKS-14213D?style=for-the-badge"></a>
@@ -70,6 +69,10 @@ The Pharokka-only notebook is designed to run in a Conda-enabled local Jupyter e
 
 For a single uploaded/selected FASTA, set `INPUT_FILE` in the final Pharokka run cell. Otherwise, the notebook uses `SEQUENCE_CSV` and the prepared FASTA manifest. Outputs are written under `output_pharokka` (or the configured output directory) and zipped beside it.
 
+### 4. Filter the pharokka output file
+```sh
+python 3_pharokka_output_filter.py
+```
 
 <a id="run"></a>
 ## 🏁 Run
