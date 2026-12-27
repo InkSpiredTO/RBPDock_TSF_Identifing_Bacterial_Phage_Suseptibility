@@ -26,12 +26,12 @@ Running the code to generate your own copy of database is not recommended due to
 
 > ⚠️ Install the requirements **only** if you want to generate your own copy of the dataset
 
-#### Install dependencies via requirements.txt:
+### 1. Install dependencies via requirements.txt:
 ```sh
 pip install -r requirements.txt
 ```
 
-#### Download the required CSV files:
+### 2. Download the required CSV files:
 ```sh
 python download_phage_csv.py
 ```
@@ -51,7 +51,7 @@ python download_phage_csv.py --output results_metadata.csv --sequences-output re
 python download_phage_csv.py --limit 10  # process only 10 matching rows
 ```
 
-### Pharokka-only bacteriophage annotation notebook
+### 3. Use Pharokka-only bacteriophage annotation notebook
 
 The Pharokka-only notebook is designed to run in a Conda-enabled local Jupyter environment:
 
@@ -60,17 +60,13 @@ The Pharokka-only notebook is designed to run in a Conda-enabled local Jupyter e
    conda --version
    jupyter --version
    ```
-2. From the repository root, provide the required sequence CSV. The existing
-   `phagedive_ecoli_phage_sequences.csv` can be used, or it can be generated with:
-   ```sh
-   python download_phage_csv.py
-   ```
-3. Start Jupyter from the repository root so the notebook can find its input and output paths:
+
+2. Start Jupyter from the repository root so the notebook can find its input and output paths:
    ```sh
    jupyter lab
    ```
    Open `Pharokka-only bacteriophage annotation.ipynb` and select a Python Jupyter kernel (the Conda environments used by the notebook are managed by the notebook cells, rather than by `requirements.txt`).
-4. Run the cells from top to bottom: create/verify `pharokka_env`, verify Pharokka, download `pharokka_db`, prepare FASTA files, and run Pharokka. The database download and full annotation runs can require substantial time and disk space.
+3. Run the cells from top to bottom: create/verify `pharokka_env`, verify Pharokka, download `pharokka_db`, prepare FASTA files, and run Pharokka. The database download and full annotation runs can require substantial time and disk space.
 
 For a single uploaded/selected FASTA, set `INPUT_FILE` in the final Pharokka run cell. Otherwise, the notebook uses `SEQUENCE_CSV` and the prepared FASTA manifest. Outputs are written under `output_pharokka` (or the configured output directory) and zipped beside it.
 
