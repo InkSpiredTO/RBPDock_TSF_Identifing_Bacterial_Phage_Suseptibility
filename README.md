@@ -5,16 +5,16 @@ Pharokka, runs the 2025 fine-tuned PhageRBPdetect ESM-2 v4 model, and creates
 a final candidate RBP table.
 
 <p align="center">
-  <a href="#how-it-works"><img alt="How it works" src="https://img.shields.io/badge/HOW%20IT%20WORKS-14213D?style=for-the-badge"></a>
-  <a href="#current-status"><img alt="Current status" src="https://img.shields.io/badge/CURRENT%20STATUS-7B2CBF?style=for-the-badge"></a>
-  <a href="#requirements"><img alt="Requirements" src="https://img.shields.io/badge/REQUIREMENTS-F2A7C6?style=for-the-badge&labelColor=14213D"></a>
-  <a href="#run"><img alt="Run" src="https://img.shields.io/badge/RUN-14213D?style=for-the-badge"></a>
-  <a href="#outputs"><img alt="Outputs" src="https://img.shields.io/badge/OUTPUTS-7B2CBF?style=for-the-badge"></a>
-  <a href="#project-layout"><img alt="Project layout" src="https://img.shields.io/badge/PROJECT%20LAYOUT-F2A7C6?style=for-the-badge&labelColor=14213D"></a>
+  <a href="#how-it-works"><img alt="How it works" src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%20HOW%20IT%20WORKS-14213D?style=for-the-badge"></a>
+  <a href="#current-status"><img alt="Current status" src="https://img.shields.io/badge/%F0%9F%8C%B8%20CURRENT%20STATUS-7B2CBF?style=for-the-badge"></a>
+  <a href="#requirements"><img alt="Requirements" src="https://img.shields.io/badge/%E2%9C%85%20REQUIREMENTS-F2A7C6?style=for-the-badge&labelColor=14213D"></a>
+  <a href="#run"><img alt="Run" src="https://img.shields.io/badge/%F0%9F%8F%81%20RUN-14213D?style=for-the-badge"></a>
+  <a href="#outputs"><img alt="Outputs" src="https://img.shields.io/badge/%F0%9F%93%A4%20OUTPUTS-7B2CBF?style=for-the-badge"></a>
+  <a href="#project-layout"><img alt="Project layout" src="https://img.shields.io/badge/%F0%9F%93%8B%20PROJECT%20LAYOUT-F2A7C6?style=for-the-badge&labelColor=14213D"></a>
 </p>
 
 <a id="how-it-works"></a>
-## How it works
+## ⚙️ How it works
 
 The workflow has five stages:
 
@@ -39,7 +39,7 @@ The model predictions and Pharokka annotations are combined using:
   - `4`: both methods predict non-RBP
 
 <a id="current-status"></a>
-## Current status
+## 🌸 Current status
 
 The repository contains scripts for the complete local pipeline, but generating
 the dataset from scratch is computationally intensive and requires substantial
@@ -59,7 +59,7 @@ tracked in Git. The script can download/extract the model or use an existing
 local model directory.
 
 <a id="requirements"></a>
-## Requirements
+## ✅ Requirements
 
 ### Python dependencies
 
@@ -113,7 +113,7 @@ The extracted directory must contain `config.json`, `model.safetensors`,
 tokenizer files, and the supporting model metadata.
 
 <a id="run"></a>
-## Run
+## 🏁 Run
 
 Run the stages from the repository root.
 
@@ -216,7 +216,7 @@ the phage order in `phagedive_ecoli_phages.csv`, sorts proteins within each
 phage, and writes `RBPs.csv`.
 
 <a id="outputs"></a>
-## Outputs
+## 📤 Outputs
 
 ### `PhageRBPDetect_predictions.csv`
 
@@ -246,7 +246,7 @@ Within each `output_pharokka/<sample>/` directory:
 - `unfiltered_phanotate.faa`
 
 <a id="project-layout"></a>
-## Project layout
+## 📋 Project layout
 
 - `1_download_phage_csv.py`: downloads PhageDive metadata and sequences.
 - `2_Pharokka-only bacteriophage annotation.ipynb`: prepares FASTA inputs and
@@ -264,7 +264,7 @@ Within each `output_pharokka/<sample>/` directory:
 - `PhageRBPDetect_predictions.csv`: combined model/Pharokka predictions.
 - `RBPs.csv`: final filtered candidate RBP table.
 
-## Notes and limitations
+## 📝 Notes and limitations
 
 - Full dataset generation is long-running and disk-intensive.
 - `PhageRBPdetect_model/` contains older XGBoost/HMM-era assets and is not used
