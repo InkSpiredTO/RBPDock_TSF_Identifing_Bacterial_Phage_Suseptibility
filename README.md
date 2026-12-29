@@ -45,14 +45,20 @@ The repository contains scripts for the complete local pipeline, but generating
 the dataset from scratch is computationally intensive and requires substantial
 storage and time.
 
-Current generated artifacts include:
+The downloaded/generated data artifacts are omitted from Git. After running
+the pipeline, the project creates:
 
 - `phagedive_ecoli_phages.csv`
 - `phagedive_ecoli_phage_sequences.csv`
-- `phagedive_ecoli_fastas/`
+- `phagedive_ecoli_fastas/` (generated)
 - `output_pharokka/`
 - `PhageRBPDetect_predictions.csv`
 - `RBPs.csv`
+
+These files/directories will not appear in a fresh GitHub clone until their
+corresponding pipeline stages are run. `RBPdetect_v4_ESMfine/` and
+`RBPdetect_v4_ESMfine.zip` are also excluded from Git and must be downloaded
+or generated locally.
 
 The model archive and extracted v4 model directory are intentionally not
 tracked in Git. The script can download/extract the model or use an existing
@@ -257,18 +263,21 @@ Within each `output_pharokka/<sample>/` directory:
   combines predictions with Pharokka annotations, and writes the combined CSV.
 - `5_find_RBPs_sanity_checks.py`: removes consensus-4 rows and creates
   `RBPs.csv`.
-- `phagedive_ecoli_phages.csv`: phage metadata.
-- `phagedive_ecoli_phage_sequences.csv`: source genome sequence text.
-- `output_pharokka/`: per-phage Pharokka outputs.
-- `RBPdetect_v4_ESMfine/`: local v4 model directory, not tracked in Git.
-- `PhageRBPDetect_predictions.csv`: combined model/Pharokka predictions.
-- `RBPs.csv`: final filtered candidate RBP table.
+- `phagedive_ecoli_phages.csv`: generated/downloaded phage metadata.
+- `phagedive_ecoli_phage_sequences.csv`: generated/downloaded source genome
+  sequence text.
+- `output_pharokka/`: generated per-phage Pharokka outputs.
+- `RBPdetect_v4_ESMfine/`: locally downloaded v4 model directory, not tracked
+  in Git.
+- `PhageRBPDetect_predictions.csv`: generated combined model/Pharokka
+  predictions.
+- `RBPs.csv`: generated final filtered candidate RBP table.
 
 ## 📝 Notes and limitations
 
 - Full dataset generation is long-running and disk-intensive.
-- `PhageRBPdetect_model/` contains older XGBoost/HMM-era assets and is not used
-  by the v4 ESM-2 inference script.
+- `PhageRBPdetect_model/` is not included in a fresh GitHub clone and is not
+  used by the v4 ESM-2 inference script.
 - ESM-2 sequences are truncated at the configured maximum length; very long
   proteins may lose sequence content.
 - CPU inference is usable but substantially slower than GPU inference.
