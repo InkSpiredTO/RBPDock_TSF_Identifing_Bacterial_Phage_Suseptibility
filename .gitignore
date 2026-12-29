@@ -8,7 +8,7 @@ pharokka_smoke
 output_pharokka
 phagedive_ecoli_fastas
 phagedive_ecoli_fasta_manifest.json
-PhageRBPDetect_predicted_RBPs.csv
+PhageRBPDetect_predictions_RBPs.csv
 RBPdetect_v4_ESMfine
 RBPdetect_v4_ESMfine.zip
 output_pharokka.zip
