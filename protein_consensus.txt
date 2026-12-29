@@ -1,0 +1,4 @@
+1 - PhageRBPdetect and Pharokka both classified the protein as RBP (Likley RBP protein) - Keep
+2 - Pharokka classified the protein as RBP but PhageRBPdetect did not (RBP protein that might have been truncated, misleading the model) - Keep
+3 - PhageRBPdetect classified the protein as RBP but Pharokka did not (A possibly new RBP protein) - Keep
+4 - PhageRBPdetect and Pharokka both classified the protein as NOT RBP (Likley not RBP) - Remove
