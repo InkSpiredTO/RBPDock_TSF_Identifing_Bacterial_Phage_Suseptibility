@@ -331,7 +331,7 @@ def parse_args():
     parser.add_argument(
         "--download-model",
         action="store_true",
-        help="Download and extract RBPdetect_v4_ESMfine if needed",
+        help="Only download/extract RBPdetect_v4_ESMfine if needed, then exit",
     )
     return parser.parse_args()
 
@@ -348,6 +348,11 @@ def main():
         raise SystemExit("--batch-size must be at least 1")
     if args.max_length < 2:
         raise SystemExit("--max-length must be at least 2")
+
+    if args.download_model:
+        download_model(model_dir)
+        return
+
     if not output_dir.is_dir():
         raise SystemExit(f"Output directory not found: {output_dir}")
     if not phages_csv.is_file():
@@ -359,9 +364,6 @@ def main():
         phage_ids = accession_to_phage_id(phages_csv, sequences_csv)
     except (OSError, csv.Error, ValueError) as exc:
         raise SystemExit(f"Could not map sequence accessions to phage IDs: {exc}") from exc
-
-    if args.download_model:
-        download_model(model_dir)
 
     if not model_is_complete(model_dir):
         raise SystemExit(
